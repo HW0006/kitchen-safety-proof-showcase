@@ -1,0 +1,145 @@
+[
+  {
+    "name": "Spanish Seafood Paella",
+    "origin": "Barcelona",
+    "cat": "mediterranean",
+    "joy": 9.6,
+    "allergens": [
+      "shellfish"
+    ],
+    "temp_f": 145
+  },
+  {
+    "name": "Grilled Branzino Lemon Olive Oil",
+    "origin": "Amalfi",
+    "cat": "mediterranean",
+    "joy": 9.5,
+    "allergens": [
+      "fish"
+    ],
+    "temp_f": 145
+  },
+  {
+    "name": "Greek Avgolemono Lemon Chicken Soup",
+    "origin": "Athens",
+    "cat": "mediterranean",
+    "joy": 9.4,
+    "allergens": [
+      "egg"
+    ],
+    "temp_f": 165
+  },
+  {
+    "name": "Greek Village Salad",
+    "origin": "Santorini",
+    "cat": "mediterranean",
+    "joy": 9.0,
+    "allergens": [
+      "milk"
+    ],
+    "temp_f": null
+  },
+  {
+    "name": "Taiwanese Tomato Egg",
+    "origin": "Taiwan",
+    "cat": "asian",
+    "joy": 9.2,
+    "allergens": [
+      "egg"
+    ],
+    "temp_f": 160
+  },
+  {
+    "name": "Chicken Congee",
+    "origin": "Taiwan/China",
+    "cat": "asian",
+    "joy": 9.5,
+    "allergens": [],
+    "temp_f": 165
+  },
+  {
+    "name": "Miso Soup with Tofu",
+    "origin": "Japan",
+    "cat": "asian",
+    "joy": 8.8,
+    "allergens": [
+      "soy"
+    ],
+    "temp_f": 165
+  },
+  {
+    "name": "Century Egg Tofu Salad",
+    "origin": "Taiwan",
+    "cat": "asian",
+    "joy": 8.7,
+    "allergens": [
+      "egg",
+      "soy"
+    ],
+    "temp_f": null
+  },
+  {
+    "name": "Kimchi Paella",
+    "origin": "Korea x Spain fusion",
+    "cat": "novel_fusion",
+    "joy": 9.3,
+    "allergens": [
+      "shellfish",
+      "soy"
+    ],
+    "temp_f": 145
+  },
+  {
+    "name": "Matcha Tiramisu",
+    "origin": "Japan x Italy fusion",
+    "cat": "novel_fusion",
+    "joy": 9.4,
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "temp_f": null
+  },
+  {
+    "name": "Bubble Tea Panna Cotta",
+    "origin": "Taiwan x Italy fusion",
+    "cat": "novel_fusion",
+    "joy": 9.1,
+    "allergens": [
+      "milk"
+    ],
+    "temp_f": null
+  },
+  {
+    "name": "Watermelon Feta Chili Honey",
+    "origin": "Mediterranean novel",
+    "cat": "novel_fusion",
+    "joy": 8.9,
+    "allergens": [
+      "milk"
+    ],
+    "temp_f": null
+  },
+  {
+    "name": "Shiso Pesto Noodles",
+    "origin": "Japan x Italy fusion",
+    "cat": "novel_fusion",
+    "joy": 9.0,
+    "allergens": [
+      "wheat"
+    ],
+    "temp_f": 165
+  },
+  {
+    "name": "Olive Oil Ice Cream Sea Salt Lemon",
+    "origin": "Mediterranean novel",
+    "cat": "novel_fusion",
+    "joy": 8.8,
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "temp_f": null
+  }
+]
